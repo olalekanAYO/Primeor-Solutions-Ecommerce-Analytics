@@ -1,0 +1,1 @@
+select [market],SUM([sales]) AS Total_Revenue From [Ecommerce Cleaned].[dbo].[E commerce cleaned cs]group by [market] order by Total_Revenue DESC;

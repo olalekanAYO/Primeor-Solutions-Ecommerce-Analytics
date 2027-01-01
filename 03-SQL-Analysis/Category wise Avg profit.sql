@@ -1,0 +1,1 @@
+Select [category],AVG([profit])as Average_Profit from [Ecommerce Cleaned].[dbo].[E commerce cleaned cs] group by [category]order by avg ([Profit]) DESC;

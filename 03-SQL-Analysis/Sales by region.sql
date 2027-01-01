@@ -1,0 +1,1 @@
+SELECT [region],SUM([sales])AS Total_sales from [Ecommerce Cleaned].[dbo].[E commerce cleaned cs]group by [region]order by Total_sales DESC;

@@ -1,0 +1,1 @@
+select [sub_category],SUM([sales]) as Total_Revenue from [Ecommerce Cleaned].[dbo].[E commerce cleaned cs] group by [sub_category] order by [Total_Revenue]DESC;

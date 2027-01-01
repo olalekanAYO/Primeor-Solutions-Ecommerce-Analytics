@@ -1,0 +1,1 @@
+select [order_id],[Order_date],[customer_name],[product_name],[sales],[profit]from[Ecommerce Cleaned].[dbo].[E commerce cleaned cs]where[profit]<0 order by [profit] ASC;

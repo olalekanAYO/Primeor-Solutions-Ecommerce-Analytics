@@ -1,0 +1,1 @@
+SELECT TOP 10 [customer_name],SUM([sales])AS Total_sales from [Ecommerce Cleaned].[dbo].[E commerce cleaned cs]group by [customer_name]order by Total_sales DESC;

@@ -1,0 +1,1 @@
+select [ship_mode],COUNT(*) As Total_Orders from [Ecommerce Cleaned].[dbo].[E commerce cleaned cs]group by [ship_mode]order by Total_Orders DESC;

@@ -1,0 +1,1 @@
+SELECT TOP 10 [product_name],SUM([profit])AS Total_profit from [Ecommerce Cleaned].[dbo].[E commerce cleaned cs]group by [product_name]order by SUM([profit]) DESC;

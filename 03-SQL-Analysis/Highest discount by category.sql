@@ -1,0 +1,1 @@
+Select [category],max([discount])as Highest_Discount from [Ecommerce Cleaned].[dbo].[E commerce cleaned cs] group by [category]order by Highest_Discount DESC;

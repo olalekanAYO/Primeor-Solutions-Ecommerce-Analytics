@@ -1,0 +1,1 @@
+select YEAR([Order_date])AS sales_year,MONTH([Order_date])as sales_month,SUM([sales])as total_sales from[Ecommerce Cleaned].[dbo].[E commerce cleaned cs]group by YEAR([Order_date]),MONTH([Order_date])order by sales_year,sales_month;
